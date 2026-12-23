@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-emerald-sanctuary: #05130E;
+  --color-emerald-well: #030D09;
+  --color-emerald-surface: #0A1E16;
+  --color-emerald-elevated: #0F2A20;
+  --color-gold-antique: #D4AF37;
+  --color-gold-bright: #E8C96B;
+  --color-gold-muted: #9E822B;
+  --color-ivory: #F5F1E6;
+  --color-ivory-muted: #A9B8B0;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #05130E;
+  --bg-surface: #0A1E16;
+  --bg-elevated: #0F2A20;
+  --border-gold: rgba(212, 175, 55, 0.16);
+  --border-subtle: rgba(245, 241, 230, 0.08);
+  --gold: #D4AF37;
+  --gold-light: #E8C96B;
+  --text-primary: #F5F1E6;
+  --text-secondary: #A9B8B0;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  font-feature-settings: "liga" 1, "calt" 1;
+}
+
+/* Subtle Islamic geometric lattice background texture */
+.islamic-lattice {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.07) 1px, transparent 1px),
+    radial-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Custom hairline gold range slider for audio seek & volume */
+input[type="range"].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].gold-slider:focus-visible {
+  outline: 2px solid rgba(212, 175, 55, 0.65);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+input[type="range"].gold-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type="range"].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: #E8C96B;
+  border: 2px solid #05130E;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.5);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].gold-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.18);
+}
+
+input[type="range"].gold-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type="range"].gold-slider::-moz-range-thumb {
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #E8C96B;
+  border: 2px solid #05130E;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.5);
+}
+
+/* Slow reverent rotation for playing medallion */
+@keyframes sanctuary-slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.medallion-spin {
+  animation: sanctuary-slow-spin 42s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .medallion-spin {
+    animation: none;
+  }
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #040F0B;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.24);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.42);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

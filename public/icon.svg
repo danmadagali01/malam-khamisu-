@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#061912"/>
+  <g transform="translate(256, 256)" fill="none" stroke="#D4AF37" stroke-linejoin="miter">
+    <!-- Outer double Rub el Hizb eight-pointed star -->
+    <rect x="-118" y="-118" width="236" height="236" stroke-width="18"/>
+    <rect x="-118" y="-118" width="236" height="236" stroke-width="18" transform="rotate(45)"/>
+    <rect x="-92" y="-92" width="184" height="184" stroke-width="8" opacity="0.88"/>
+    <rect x="-92" y="-92" width="184" height="184" stroke-width="8" transform="rotate(45)" opacity="0.88"/>
+    <circle cx="0" cy="0" r="68" stroke-width="4" opacity="0.9"/>
+    <circle cx="0" cy="0" r="14" fill="#D4AF37" stroke="none"/>
+  </g>
+</svg>

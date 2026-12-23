@@ -1,0 +1,6 @@
+{
+  "name": "Malam Khamisu – Juz'u Amma",
+  "description": "Premium Quran recitation player for Juz'u Amma (37 Surahs, Surahs 78–114) recited by Malam Khamisu, with MP4A / M4A audio catalogue management, offline downloads, and a shared Android-ready backend API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
